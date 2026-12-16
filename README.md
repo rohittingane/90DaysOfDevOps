@@ -12,9 +12,9 @@ This curiosity motivated me to start my **90 Days of DevOps journey** — a hand
 
 ## 📌 Progress
 
-**Currently Completed: Day 38 / 90** 🚀
+**Currently Completed: Day 77 / 90** 🚀
 
-Progress: `████████████░░░░░░░░░░░░░░░░` 42%
+Progress: `████████████████████████░░░░` 86%
 
 This repository contains my daily hands-on practice, notes, scripts, and mini-projects while learning DevOps.
 
@@ -84,38 +84,73 @@ This repository contains my daily hands-on practice, notes, scripts, and mini-pr
 | Day 36 | Docker Project: Dockerize a Full Application | [View](./2026/day-36/) |
 | Day 37 | Docker Revision and Cheat Sheet | [View](./2026/day-37/) |
 
-### 🔄 CI/CD and GitHub Actions (Days 38–49) — *In Progress*
+### ✅ CI/CD and GitHub Actions (Days 38–49)
 
 | Day | Topic | Link |
 |---|---|---|
 | Day 38 | YAML Basics | [View](./2026/day-38/) |
-| Day 39 | What is CI/CD? | *Coming soon* |
-| Day 40 | Your First GitHub Actions Workflow | *Coming soon* |
-| Day 41 | Triggers and Matrix Builds | *Coming soon* |
-| Day 42 | Runners: GitHub-Hosted and Self-Hosted | *Coming soon* |
-| Day 43 | Jobs, Steps, Env Vars and Conditionals | *Coming soon* |
-| Day 44 | Secrets, Artifacts and Running Real Tests in CI | *Coming soon* |
-| Day 45 | Docker Build and Push in GitHub Actions | *Coming soon* |
-| Day 46 | Reusable Workflows and Composite Actions | *Coming soon* |
-| Day 47 | Advanced Triggers: PR Events, Cron Schedules and Event-Driven Pipelines | *Coming soon* |
-| Day 48 | GitHub Actions Project: End-to-End CI/CD Pipeline | *Coming soon* |
-| Day 49 | DevSecOps: Add Security to Your CI/CD Pipeline | *Coming soon* |
+| Day 39 | What is CI/CD? | [View](./2026/day-39/) |
+| Day 40 | Your First GitHub Actions Workflow | [View](./2026/day-40/) |
+| Day 41 | Triggers and Matrix Builds | [View](./2026/day-41/) |
+| Day 42 | Runners: GitHub-Hosted and Self-Hosted | [View](./2026/day-42/) |
+| Day 43 | Jobs, Steps, Env Vars and Conditionals | [View](./2026/day-43/) |
+| Day 44 | Secrets, Artifacts and Running Real Tests in CI | [View](./2026/day-44/) |
+| Day 45 | Docker Build and Push in GitHub Actions | [View](./2026/day-45/) |
+| Day 46 | Reusable Workflows and Composite Actions | [View](./2026/day-46/) |
+| Day 47 | Advanced Triggers: PR Events, Cron Schedules and Event-Driven Pipelines | [View](./2026/day-47/) |
+| Day 48 | GitHub Actions Project: End-to-End CI/CD Pipeline | [View](./2026/day-48/) |
+| Day 49 | DevSecOps: Add Security to Your CI/CD Pipeline | [View](./2026/day-49/) |
+
+### ✅ Kubernetes (Days 50–60)
+
+| Day | Topic | Link |
+|---|---|---|
+| Day 50 | Kubernetes Architecture and Cluster Setup | [View](./2026/day-50/) |
+| Day 51 | Kubernetes Manifests and Your First Pods | [View](./2026/day-51/) |
+| Day 52 | Kubernetes Namespaces and Deployments | [View](./2026/day-52/) |
+| Day 53 | Kubernetes Services | [View](./2026/day-53/) |
+| Day 54 | Kubernetes ConfigMaps and Secrets | [View](./2026/day-54/) |
+| Day 55 | Persistent Volumes (PV) and Persistent Volume Claims (PVC) | [View](./2026/day-55/) |
+| Day 56 | Kubernetes StatefulSets | [View](./2026/day-56/) |
+| Day 57 | Resource Requests, Limits, and Probes | [View](./2026/day-57/) |
+| Day 58 | Metrics Server and Horizontal Pod Autoscaler (HPA) | [View](./2026/day-58/) |
+| Day 59 | Helm -- Kubernetes Package Manager | [View](./2026/day-59/) |
+| Day 60 | Capstone: Deploy WordPress + MySQL on Kubernetes | [View](./2026/day-60/) |
+
+### ✅ TerraWeek — Terraform (Days 61–67)
+
+| Day | Topic | Link |
+|---|---|---|
+| Day 61 | Introduction to Terraform and Your First AWS Infrastructure | [View](./2026/day-61/) |
+| Day 62 | Providers, Resources and Dependencies | [View](./2026/day-62/) |
+| Day 63 | Variables, Outputs, Data Sources and Expressions | [View](./2026/day-63/) |
+| Day 64 | Terraform State Management and Remote Backends | [View](./2026/day-64/) |
+| Day 65 | Terraform Modules: Build Reusable Infrastructure | [View](./2026/day-65/) |
+| Day 66 | Provision an EKS Cluster with Terraform Modules | [View](./2026/day-66/) |
+| Day 67 | TerraWeek Capstone: Multi-Environment Infrastructure with Workspaces and Modules | [View](./2026/day-67/) |
+
+### ✅ Ansible (Days 68–72)
+
+| Day | Topic | Link |
+|---|---|---|
+| Day 68 | Introduction to Ansible and Inventory Setup | [View](./2026/day-68/) |
+| Day 69 | Ansible Playbooks and Modules | [View](./2026/day-69/) |
+| Day 70 | Variables, Facts, Conditionals and Loops | [View](./2026/day-70/) |
+| Day 71 | Roles, Galaxy, Templates and Vault | [View](./2026/day-71/) |
+| Day 72 | Ansible Project: Automate Docker and Nginx Deployment | [View](./2026/day-72/) |
+
+### ✅ Observability (Days 73–77)
+
+| Day | Topic | Link |
+|---|---|---|
+| Day 73 | Introduction to Observability and Prometheus | [View](./2026/day-73/) |
+| Day 74 | Node Exporter, cAdvisor, and Grafana Dashboards | [View](./2026/day-74/) |
+| Day 75 | Log Management with Loki and Promtail | [View](./2026/day-75/) |
+| Day 76 | OpenTelemetry and Alerting | [View](./2026/day-76/) |
+| Day 77 | Observability Project: Full Stack with Docker Compose | [View](./2026/day-77/) |
 
 <details>
-<summary>📦 View remaining roadmap (Days 50–90)</summary>
-
-### Kubernetes (Days 50–60)
-Cluster setup, Pods, Deployments, Services, ConfigMaps/Secrets, PV/PVC, StatefulSets, HPA, Helm, and a WordPress + MySQL capstone.
-
-### TerraWeek — Terraform (Days 61–67)
-Providers/resources, variables & state, modules, EKS provisioning, and a multi-environment capstone.
-
-### Ansible (Days 68–72)
-Inventory, playbooks, roles, Vault, and a Docker/Nginx automation project.
-
-### Observability (Days 73–77)
-Prometheus, Node Exporter, cAdvisor, Grafana, Loki/Promtail, OpenTelemetry, alerting.
-*Reference: [observability-for-devops](https://github.com/LondheShubham153/observability-for-devops)*
+<summary>📦 View remaining roadmap (Days 78–90)</summary>
 
 ### Helm (Days 78–80)
 Chart basics, custom charts, multi-environment deployment + CI/CD.
@@ -149,13 +184,19 @@ The complete DevOps journey — wrap-up and reflection.
 
 ### Containers & CI/CD
 - Docker, Docker Compose, multi-stage builds
-- YAML, GitHub Actions, DevSecOps pipelines *(currently here)*
+- YAML, GitHub Actions, DevSecOps pipelines
 
-### Cloud & Infrastructure *(upcoming)*
-- Kubernetes, Helm, Terraform, Ansible
-- AWS / Amazon EKS
-- Observability (Prometheus, Grafana, Loki)
-- GitOps with ArgoCD
+### Orchestration & Infrastructure as Code
+- Kubernetes (Pods, Deployments, Services, StatefulSets, HPA, Helm basics)
+- Terraform (state, modules, workspaces, EKS) and Ansible (playbooks, roles, Vault)
+
+### Observability
+- Prometheus, Node Exporter, cAdvisor, Grafana
+- Loki/Promtail, OpenTelemetry, alerting
+
+### Upcoming
+- Helm charts, Amazon EKS, GitOps with ArgoCD
+- Agentic AI for DevOps
 
 ---
 
@@ -167,10 +208,16 @@ The complete DevOps journey — wrap-up and reflection.
 │   ├── day-01
 │   ├── day-02
 │   ├── ...
-│   └── day-38
+│   └── day-90
 │
 └── README.md
 ```
+
+---
+
+## 📚 My Notes
+
+Cheat sheets, command tables and day-wise notes for all topics are in my [devops-notes](https://github.com/rohittingane/devops-notes) repo.
 
 ---
 
